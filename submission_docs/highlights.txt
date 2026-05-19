@@ -1,0 +1,5 @@
+- Hybrid CP-SAT and warm-started QIGA framework for airline disruption recovery.
+- Four-regime map governed by CP-SAT's residual optimality gap delineates when hybrid optimisation helps and when it hurts.
+- Warm-start preserves feasibility unconditionally; worst-case objective regression is bounded to -0.7% by the Q-bit measurement drift phenomenon.
+- Bidirectional SHAP-to-constraint coupling links pre-diagnostic features to binding constraints, targeting EASA AMC 20-42 traceability.
+- Validated across five instance families up to 1,617 flights over 12 days using rolling-horizon decomposition; FTL sensitivity analysis confirms regulator-safe encoding.
